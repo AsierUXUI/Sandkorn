@@ -2,6 +2,17 @@ import type { Boycott } from '@/types/boycott'
 
 export const boycotts: Boycott[] = [
   {
+    id: 'boycott-meta-may-2026',
+    companyId: 'meta',
+    startDate: '2026-05-01',
+    endDate: '2026-05-31',
+    goal: 3000,
+    grains: 874,
+    cityGrains: 412,
+    yourGrains: 1,
+    tagline: 'Delete your data before they sell it',
+  },
+  {
     id: 'boycott-wolt-apr-2026',
     companyId: 'wolt',
     startDate: '2026-04-01',
