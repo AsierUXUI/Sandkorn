@@ -13,6 +13,45 @@ export interface BoycottBriefing {
 
 export const briefings: BoycottBriefing[] = [
   {
+    boycottId: 'boycott-meta-may-2026',
+    beats: [
+      {
+        id: 'meta-1',
+        headline: 'Your data is the product.',
+        body: 'Meta earned DKK 1,350 per Danish user in 2023 — by selling targeted ad slots built from your photos, messages, location, and browsing history. You never consented to that business model.',
+        source: 'Meta Annual Report, 2023',
+      },
+      {
+        id: 'meta-2',
+        headline: 'A €1.2 billion GDPR fine.',
+        body: 'In May 2023, Meta received the largest GDPR fine in history for illegally transferring EU user data to US servers. They paid, continued the practice, and are still operating in Denmark.',
+        source: 'Irish DPC / European Data Protection Board, May 2023',
+      },
+      {
+        id: 'meta-3',
+        headline: 'Kids in the crosshairs.',
+        body: "Internal Meta research — leaked by whistleblower Frances Haugen — showed the company knew Instagram worsened body image and depression in teenage girls. They hid the findings and kept the algorithm unchanged.",
+        source: 'Wall Street Journal, Sep 2021',
+      },
+      {
+        id: 'meta-4',
+        headline: 'Democracy as collateral damage.',
+        body: 'Researchers at Facebook itself found its algorithms actively promoted outrage and division because angry users engage more. The fix was shelved before the 2020 US election to avoid political backlash.',
+        source: 'MIT Technology Review, Oct 2021',
+      },
+      {
+        id: 'meta-5',
+        headline: 'You can leave — and take your data.',
+        body: 'GDPR gives you the right to download everything Meta holds on you and demand deletion. It takes 10 minutes. Sandkorn can generate the legal request automatically.',
+      },
+      {
+        id: 'meta-6',
+        headline: 'Join 874 people deleting Meta.',
+        body: 'This month, 874 people in Denmark have committed to removing Meta from their lives. Each grain you add is one more signal that this is not acceptable.',
+      },
+    ],
+  },
+  {
     boycottId: 'boycott-wolt-apr-2026',
     beats: [
       {
